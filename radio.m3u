@@ -8,17 +8,17 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/WQQOFMAAC.aac
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',104.7 toledo wiot
 https://stream.revma.ihrhls.com/zc1849
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',104.5 saginaw wilz
-http://playerservices.streamtheworld.com/api/livestream-redirect/WILZFMAAC.aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/WILZFMAAC.aac
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',104.5 grand rapids snx
 https://stream.revma.ihrhls.com/zc1173
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',103.9 owosso the fox
 https://crystalout.surfernetwork.com:8001/WRSR-FM_MP3
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',102.5 bay city wiog
-http://playerservices.streamtheworld.com/api/livestream-redirect/WIOGFMAAC.aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/WIOGFMAAC.aac
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',101.1 detroit the wrif
-http://playerservices.streamtheworld.com/api/livestream-redirect/WRIFFMAAC.aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/WRIFFMAAC.aac
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',100.7 lansing witl
-http://stream.abacast.net/direct/townsquare-witlfmaac-ibc3
+https://stream.abacast.net/direct/townsquare-witlfmaac-ibc3
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',100.5 grand rapids the river
 https://live.amperwave.net/manifest/townsquare-wtrvfmaac-ibc3
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',100.3 detroit wnic
@@ -26,17 +26,17 @@ https://stream.revma.ihrhls.com/zc1153
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',97.9 detroit wjlb
 https://stream.revma.ihrhls.com/zc1141
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',96.3 detroit wdvd
-http://playerservices.streamtheworld.com/api/livestream-redirect/WDVDFMAAC_SC
+https://playerservices.streamtheworld.com/api/livestream-redirect/WDVDFMAAC_SC
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',95.5 detroit channel 95.5
 https://stream.revma.ihrhls.com/zc1145
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',94.7 detroit channel wcsx
-http://playerservices.streamtheworld.com/api/livestream-redirect/WCSXFMAACIHR.aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/WCSXFMAACIHR.aac
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',93.7 grand rapids b93
 https://stream.revma.ihrhls.com/zc1157
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',93.3 saginaw wkqz
-http://playerservices.streamtheworld.com/api/livestream-redirect/WKQZFMAAC.aac
+https://playerservices.streamtheworld.com/api/livestream-redirect/WKQZFMAAC.aac
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',grandrapids top country
-http://naxos.cdnstream.com/1398_128
+https://naxos.cdnstream.com/1398_128
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',977 hitz music
 https://playerservices.streamtheworld.com/api/livestream-redirect/977_HITSAAC.aac
 #EXTINF:-1 tvg-id='' tvg-name='' tvg-logo='' group-title='audio channels',977 alternative music
